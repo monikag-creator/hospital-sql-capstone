@@ -35,7 +35,7 @@ Joins, subqueries, GROUP BY / HAVING, triggers, stored procedures, transactions,
 ## How to run
 1. Install MySQL and MySQL Workbench
 2. Open `hospital_capstone.sql` in Workbench
-3. Run it section by section
+3. Run the whole script (Ctrl+Shift+Enter). Each query result appears in its own tab.
 
 ## Screenshots
 See the `screenshots` folder.
